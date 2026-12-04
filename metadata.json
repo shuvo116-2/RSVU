@@ -1,0 +1,6 @@
+{
+  "name": "Robotics Society of Varendra University",
+  "description": "Official digital headquarters, interactive 3D robotics laboratory, research divisions, projects, leadership directory, and content management platform for the Robotics Society of Varendra University in Rajshahi, Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
